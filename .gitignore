@@ -1,0 +1,54 @@
+# .NET Core build outputs
+/bin/
+/obj/
+/publish/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Database files
+*.mdf
+*.ldf
+*.db
+
+# Logs
+*.log
+*.logs
+
+# Environment files
+appsettings.Development.json
+appsettings.Production.json
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!packages/repositories.config
+
+# dotnet tools
+.dotnet/
+tools/
+
+# Temp files
+*.tmp
+*.temp
